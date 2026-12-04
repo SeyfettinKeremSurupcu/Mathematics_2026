@@ -40,6 +40,4 @@ Both one-sided derivatives exist for **all $a \in \mathbb{R}$**. They agree if a
 
 **3. Differentiability at $x=0$:** The function is differentiable at $x=0$ only for **$a = 0$**, in which case $f'(0) = 0$.
 
-**Why continuity alone is not sufficient:** Continuity only guarantees that the two branches meet at $(0,0)$ without a jump. When $a \neq 0$, the graph meets at a sharp corner with slope $a$ on the left and slope $0$ on the right, so no single tangent line exists at $x=0$.
-
----
+**Why continuity alone is not sufficient:** Continuity only guarantees that the left-hand and right-hand limits of $f(x)$ match $f(0)$ at $x=0$. Differentiability additionally requires the two-sided limit of the difference quotient to exist. Whenever $a \neq 0$, the left-hand and right-hand derivatives are unequal ($f'_-(0) = a \neq 0 = f'_+(0)$), so $f'(0)$ does not exist even though $f$ is continuous at $x=0$.
