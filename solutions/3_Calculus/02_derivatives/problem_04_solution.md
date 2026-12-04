@@ -26,6 +26,6 @@ f'(x) &= \frac{(2x)(x-1) - (x^2+1)(1)}{(x-1)^2} \\
 \end{aligned}
 $$
 
-- **Role of $x \neq 1$:** The restriction remains necessary because $f$ is undefined at $x=1$ (where it has a vertical asymptote), and the denominator $(x-1)^2$ of $f'(x)$ is also zero at $x=1$. A function cannot be differentiable at a point outside its domain.
+- **Role of $x \neq 1$:** The restriction remains necessary because $f$ is undefined at $x=1$. Moreover, evaluating the numerator at $x=1$ gives $1^2+1=2 \neq 0$, so the factor $x-1$ does not cancel and the function has a vertical asymptote at $x=1$. The denominator $(x-1)^2$ of $f'(x)$ is also zero at $x=1$, and a function cannot be differentiable at a point outside its domain.
 
 ---
